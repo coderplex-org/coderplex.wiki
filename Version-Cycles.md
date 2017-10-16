@@ -46,3 +46,4 @@ Release manager : @rrmerugu (Ravi)
   - Discord (coderplex server) username (Link to join, if they haven’t yet)
   - If user is not logged in, show login / register popup (show popup whenever they try to do anything that requires 
     profile/login)
+  - We should have roles for all members. At the moment, just the admin and user roles are fine. 
