@@ -1,4 +1,5 @@
 # v1 : Feature set for Static Website
+Release date : 20th October
 Release manager : @M-ZubairAhmed
 
 ### Landing page : 
@@ -9,6 +10,7 @@ Release manager : @M-ZubairAhmed
   - About offline learning spaces
   - About frequent online and offline events
 - Join the community
+- Contact / social media
  
 ### Learn page :
 - All our learn guides, rendered as markdown files (no enroll feature)
