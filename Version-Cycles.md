@@ -1,5 +1,5 @@
 # v1 : Feature set for Static Website
-Release date : 20th October
+Release date : 20th October;
 Release manager : @M-ZubairAhmed
 
 ### Landing page : 
