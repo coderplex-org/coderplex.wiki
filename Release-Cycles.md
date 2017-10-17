@@ -10,7 +10,8 @@ Release manager : @M-ZubairAhmed
   - About learn guides
   - About offline learning spaces
   - About frequent online and offline events
-- Join the community (submit email id - goes to Airtable)
+- Receive updates / call for action (enter email input - goes to Airtable)
+- Join the community (Discord link)
 - Contact / social media
  
 ### Learn page :
