@@ -4,15 +4,15 @@ Release date : 20th October
 Release manager : @M-ZubairAhmed
 
 ### Landing page : 
-- Logo and navbar (items : Learn, Space, Events)
-- Banner 
-- About Coderplex and our initiatives
-  - About learn guides
-  - About offline learning spaces
-  - About frequent online and offline events
+- [x] Logo and navbar (items : Learn, Space, Events)
+- [x] Banner 
+- [x] About Coderplex and our initiatives
+  - [x] About learn guides
+  - [x] About offline learning spaces
+  - [x] About frequent online and offline events
 - Receive updates / call for action (enter email input - goes to Airtable)
 - Join the community (Discord link)
-- Contact / social media
+- [x] Contact / social media
  
 ### Learn page :
 - All our learn guides, rendered as markdown files (no enroll feature)
@@ -22,7 +22,7 @@ Release manager : @M-ZubairAhmed
 - Activities / Schedule / Culture
 
 ### Events page : 
-- Grid display of our past and future events, through meetup.com api
+- [x] Grid display of our past and future events, through meetup.com api
 
 # v2 : Feature set for Dynamic Website
 Release date : 30th October
