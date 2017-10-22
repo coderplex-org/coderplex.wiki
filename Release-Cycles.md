@@ -10,16 +10,15 @@ Release manager : @M-ZubairAhmed
   - [x] About learn guides
   - [x] About offline learning spaces
   - [x] About frequent online and offline events
-- Receive updates / call for action (enter email input - goes to Airtable)
-- Join the community (Discord link)
+- [x] Receive updates / call for action (enter email input - goes to Airtable)
+- [x] Join the community (Discord link)
 - [x] Contact / social media
  
 ### Learn page :
-- All our learn guides, rendered as markdown files (no enroll feature)
+- [ ] All our learn guides, rendered as markdown files (no enroll feature)
 
 ### Space page : 
-- About our Hackerspace or offline learning spaces initiatives and how to join
-- Activities / Schedule / Culture
+- [ ] About our Hackerspace or offline learning spaces initiatives and how to join and Activities / Schedule / Culture
 
 ### Events page : 
 - [x] Grid display of our past and future events, through meetup.com api
