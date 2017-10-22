@@ -15,10 +15,10 @@ Release manager : @M-ZubairAhmed
 - [x] Contact / social media
  
 ### Learn page :
-- [ ] All our learn guides, rendered as markdown files (no enroll feature)
+- [x] List all our Learning Guides and link them to learn repo.
 
 ### Space page : 
-- [ ] About our Hackerspace or offline learning spaces initiatives and how to join and Activities / Schedule / Culture
+- [x] About our Hackerspace or offline learning spaces initiatives and how to join and Activities / Schedule / Culture
 
 ### Events page : 
 - [x] Grid display of our past and future events, through meetup.com api
