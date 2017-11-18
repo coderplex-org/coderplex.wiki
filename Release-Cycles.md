@@ -1,5 +1,6 @@
 # v2 : Proposed feature set
 Release date : 20th November
+
 Release manager : [@M-ZubairAhmed](https://github.com/M-ZubairAhmed)
 
 ### Learn page
