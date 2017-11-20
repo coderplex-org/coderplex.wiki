@@ -1,37 +1,37 @@
 # v2 : Proposed feature set
-Release date : 20th November
+Release date : 28th November
 
 Release manager : [@M-ZubairAhmed](https://github.com/M-ZubairAhmed)
 
 ### Learn page
 #### /learn
 
-Subjects here refer to Laravel, React etc. Domain here refers to web dev, mobile etc
-- User should be able to see list of all learning guides available in the repository.
-- Each card title has to be **title of subject** rather than domain.
+*Subjects here refer to Laravel, React etc. Domain here refers to web dev, mobile etc*
+- [ ] User should be able to see list of all learning guides available in the repository.
+- [ ] Each card title has to be **title of subject** rather than domain.
 eg : Laravel Card instead of <del>Backend Card.</del>
-- Filter on top page should be based on the domains. eg web, mobile, AI etc.
-- On selecting a particular filter, below grid should populate with those particular subjects.
-- On clicking any particular card it should take it to `/learn/subject`
-- Subjects whose syllabus is incomplete should have a small mark on card, which should show *syllabus incomplete*
+- [ ] Filter on top page should be based on the domains. eg web, mobile, AI etc.
+- [ ] On selecting a particular filter, below grid should populate with those particular subjects.
+- [ ] On clicking any particular card it should take it to `/learn/subject`
+- [ ] Subjects whose syllabus is incomplete should have a small mark on card, which should show *syllabus incomplete*
 
 #### /learn/subject
 
 ##### milestone 1
-- Inspiration can be taken from [CodeAcademy](https://www.codecademy.com/learn/learn-html)
-- It should have a header with an enroll button
-- Should show the completion status
-- Have tabs for
-  - Preface
-  - Syllabus
-- It should have a collapsible format.
-- User should be able to navigate to get to content of a topic
-- Content of the topic have space where
-  - Recommended video resource
-  - Recommended text resource
-  - approx learn duration
-  - prereq
-  - Tasks
+- [ ] Inspiration can be taken from [CodeAcademy](https://www.codecademy.com/learn/learn-html)
+- [ ] It should have a header with an enroll button
+- [ ] Should show the completion status
+- [ ] Have tabs for
+  - [ ] Preface
+  - [ ] Syllabus
+- [ ] It should have a collapsible format.
+- [ ] User should be able to navigate to get to content of a topic
+- [ ] Content of the topic have space where
+  - [ ] Recommended video resource
+  - [ ] Recommended text resource
+  - [ ] approx learn duration
+  - [ ] prereq
+  - [ ] Tasks
 
 ##### milestone 2 (*under discussion*)
 - After user navigates to end topic, clicking takes it to another tab.
