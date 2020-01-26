@@ -4,8 +4,8 @@ Coderplex is a non-profit organization based out of India, with the mission of i
 
 - We believe that every single person inherently has the potential to learn, improve themselves, and live a fulfilling life. 
 - We believe that the Indian Tech Industry needs to shift from providing affordable IT services to building products that solve problems
+- We believe that it is our responsibility to uplift the underprivilidged and those lacking oppertunities or facing unnecessary obsticles, such as kids in Govt schools or women, in helping them learn modern technologies and build their career in tech. 
 - We believe that it is our responsibility to make it easier for girls and women to learn and build their career in tech
-- We believe that it is our responsibility to uplift those underprivilidged and lacking oppertunities, like kids in Govt schools, and help them learn modern tech and build a path towards a career in tech
 - We believe that it is our responsibility to provide support to Educational institutes, schools and colleges, so that they can provide their students with a more updated and accurate Education, 
 - We should apply the principles of modern pedagogy whenever trying to deliver knowledge to our community members or students 
 - We believe that India should strive to be at the forefront of modern technologies like AI and Data Science. We should invest more in innovation, research and development. 
