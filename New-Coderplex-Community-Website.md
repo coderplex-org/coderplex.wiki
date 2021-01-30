@@ -63,4 +63,4 @@ Welcome to the new Coderplex.org project features plan! Here we will maintain th
 
 ### Monthly Updates / Survey 
 - How much have you progressed towards your goal
-- Product/Market Fit Survey Questions 
+- [Product/Market Fit Survey Questions](https://businessofsoftware.org/2018/11/product-market-fit-engine-rahul-vohra-ceo-superhuman/)
