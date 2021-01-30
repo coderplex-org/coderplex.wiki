@@ -1,4 +1,4 @@
-Welcome to the coderplex wiki! Here we will maintain the user stories for our website and the various versions we will be releasing in from this point forward. 
+Welcome to the new Coderplex.org project features plan! Here we will maintain the user stories for our website.
 
 ## Landing page (root - coderplex.org) : 
 - Coderplex logo and navbar (Learn, Events, Space, Members, Projects, Jobs, Notifications, Login). No borders, all floating 
@@ -8,26 +8,25 @@ Welcome to the coderplex wiki! Here we will maintain the user stories for our we
 - Our social media (Facebook group, YouTube channel, Chatroom, Medium publication)
 - Sign up/Register (GitHub/LinkedIn)
 
-## Events (coderplex.org/events) : 
+## Events (events.coderplex.org) : 
 - View of all our upcoming and past events (meetups, coding competitions, hackathons etc)
 - Ability for admin to add events from the site itself 
-### CMS Details :
+
+### Details :
 - Event title 
 - Image (should have a default and admin should be able to upload new image)
 - Date / Time
 - Location 
 - Event description
+- Join link
 
 ### Profile (coderplex.org/username): 
-#### Head
 - Profile Pic (left side)
 - Bio (right side)
 - Currently looking for work or not (right side)
 - GitHub
 - Personal blog / resume 
 - Social media (Discord (coderplex server) nickname, LinkedIn, Facebook, Twitter)
-
-#### Body 
 - Display Goal : what is their current career goal (get a job, move to a different domain, better pay, contribute to open source, learn X technology etc)
 - Display list of Technologies (what are they already comfortable with)
 
@@ -60,5 +59,9 @@ Welcome to the coderplex wiki! Here we will maintain the user stories for our we
 - Currently working or not. If yes, company name (optional). If no, then ask to enable option to show that they are looking for work. *
 - Social media links (GitHub, Facebook, Twitter, LinkedIn, CodePen)
 - Technologies (familiar with)
-- Goal : what is their current career goal (get a job, move to a different domain, better pay, contribute to open source, learn X technology etc)
+- (Imp) Goal : what is their current career goal (get a job, move to a different domain, better pay, contribute to open source, learn X technology etc)
 - Discord (coderplex server) username (Link to join, if they haven’t yet)
+
+### Monthly Updates / Survey 
+- How much have you progressed towards your goal
+- Product/Market Fit Survey Questions 
