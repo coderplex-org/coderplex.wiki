@@ -2,11 +2,10 @@ Welcome to the new Coderplex.org project features plan! Here we will maintain th
 
 ## Landing page (root - coderplex.org) : 
 - Coderplex logo and navbar (Learn, Events, Space, Members, Projects, Jobs, Notifications, Login). No borders, all floating 
-- Coderplex banner, with white empty space around. No borders
-- Description of Coderplex, problem statement and our mission
-- Summary of our activities (open source curriculums, hackerspace, meetups, coding competitions and hackathons, recruitment)
+- Short description of Coderplex Foundation, our goals and principles, our mission statement
+- Members List (show grid of all members, users on the website)
 - Our social media (Facebook group, YouTube channel, Chatroom, Medium publication)
-- Sign up/Register (GitHub/LinkedIn)
+- Join Community (GitHub/LinkedIn)
 
 ## Events (events.coderplex.org) : 
 - View of all our upcoming and past events (meetups, coding competitions, hackathons etc)
@@ -30,7 +29,7 @@ Welcome to the new Coderplex.org project features plan! Here we will maintain th
 - Display Goal : what is their current career goal (get a job, move to a different domain, better pay, contribute to open source, learn X technology etc)
 - Display list of Technologies (what are they already comfortable with)
 
-## Jobs Board (coderplex.org/jobs) : 
+## Jobs Board (jobs.coderplex.org) : 
 - Post new jobs
 - Search/filter jobs based on tags of technologies and type of work
 - Grid of all job openings, sorted by latest submissions and interest (click rate). Show title, description and pay range
@@ -44,7 +43,7 @@ Welcome to the new Coderplex.org project features plan! Here we will maintain th
 - Salary range
 - Submit 
 
-## Login / Register (coderplex.org/login): 
+## Login / Register (coderplex.org/join): 
 - We will only use OAuth, and won't maintain any passwords ourselves. 
 - GitHub sign up for developers
 - LinkedIn sign up for employers
