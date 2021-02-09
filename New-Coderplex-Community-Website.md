@@ -38,28 +38,28 @@ Welcome to the new Coderplex.org project features plan! Here we will maintain th
 ### Posting Details 
 - Title (80 Char Limit) 
 - Company (only companies should be posting, not recruitment agencies)
-- Type of work (Full time, part time, consulting, freelance, on-site, remote)
+- Type of work (Full time, part-time, consulting, freelance, on-site, remote)
 - Description of company and the work
 - Salary range
 - Submit 
 
 ## Login / Register (coderplex.org/join): 
 - We will only use OAuth, and won't maintain any passwords ourselves. 
-- GitHub sign up for developers
-- LinkedIn sign up for employers
+- [x] GitHub sign up for developers
+- [x] LinkedIn sign up for employers
 
 ### Details required 
-- Name *
-- Profile Pic *
-- Email *
-- Contact number (optional)
-- Short Bio *
-- Dev or Employer 
-- Currently working or not. If yes, company name (optional). If no, then ask to enable option to show that they are looking for work. *
-- Social media links (GitHub, Facebook, Twitter, LinkedIn, CodePen)
-- Technologies (familiar with) # TODO (in the future)
-- (Imp) Goal : what is their current career goal (get a job, move to a different domain, better pay, contribute to open source, learn X technology etc)
-- Discord (coderplex server) username (Link to join, if they haven’t yet)
+- [x] Name *
+- [x] Profile Pic *
+- [x] Email *
+- [x] Contact number (optional)
+- [x] Short Bio *
+- [x] Dev or Employer 
+- [x] Currently working or not. If yes, company name (optional). If no, then ask to enable option to show that they are looking for work. *
+- [x] Social media links (GitHub, Facebook, Twitter, LinkedIn, CodePen)
+- [ ] Technologies (familiar with) 
+- [x] (Imp) Goal : what is their current career goal (get a job, move to a different domain, better pay, contribute to open source, learn X technology etc)
+- [x] Discord (coderplex server) username (Link to join, if they haven’t yet)
 
 ### Monthly Updates / Survey 
 - How much have you progressed towards your goal
